@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+
+
+
+.font-lobster {
+  font-family: ''lobster,serif;
+  font-weight: 600;
+  font-style: normal;
+  font-size: 27px;
+  
+}
+
